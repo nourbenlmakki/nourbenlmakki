@@ -14,9 +14,9 @@
 ## 🚀 Projects
 
 ### 🧠 Neural Network From Scratch
-*In Progress*
+Completed-Initial Implementation 
 
-Building a neural network using Python and NumPy to explore the fundamentals of machine learning, including forward propagation, backpropagation and gradient descent.
+Implemented a neural network using Python and NumPy to explore the fundamentals of machine learning, including forward propagation, backpropagation and gradient descent.
 
 ### ⌨️ Java Typing Simulator
 Developed a Java-based typing simulator with a graphical user interface using JavaFX.
