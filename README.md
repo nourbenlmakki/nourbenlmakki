@@ -16,7 +16,20 @@
 ### 🧠 Neural Network From Scratch
 Completed-Initial Implementation 
 
-Implemented a neural network using Python and NumPy to explore the fundamentals of machine learning, including forward propagation, backpropagation and gradient descent.
+Implemented a feedforward neural network using Python and NumPy without relying on deep learning frameworks such as TensorFlow or PyTorch.
+Forward propagation and backpropagation
+
+Gradient descent and weight optimisation
+
+ReLU activation functions
+
+Training and testing on separate synthetic datasets
+
+Training loss visualisation using Matplotlib
+
+Successfully matched all four unseen test targets to the displayed precision.
+
+
 
 ### ⌨️ Java Typing Simulator
 Developed a Java-based typing simulator with a graphical user interface using JavaFX.
